@@ -1,0 +1,2 @@
+robot
+-DCATKIN_DEVEL_PREFIX=/home/sav02/robots_ws/devel -DCMAKE_INSTALL_PREFIX=/home/sav02/robots_ws/install -G Unix Makefiles

@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+  <node name="robot_controller_hmi" pkg="robot" type="robot_controller_hmi.py"
+  output="screen">
+  </node>
+</launch>

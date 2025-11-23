@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<launch>
+  <node name="robot_plant_model" pkg="robot" type="robot_plant_model.py"
+  output="screen">
+  </node>
+</launch>
